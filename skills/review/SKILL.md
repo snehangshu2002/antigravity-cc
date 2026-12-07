@@ -25,7 +25,7 @@ Save the diff to `context.diff` in the temp folder. If it is very large (> ~3000
 
 Brief agy to review the diff in context: read the surrounding code, look for correctness bugs, security issues, crashes, data loss, race conditions, broken project rules (name the rule files you found, e.g. CLAUDE.md), and significant performance problems. No style nits. Every finding needs a concrete failure scenario. Do not edit files.
 
-Run with `--mode plan` and `--json-schema <this skill's folder>/findings.schema.json`.
+Run with `--mode plan`, the read-only lock from step 4 of the protocol (when agy supports `--settings`), and `--json-schema <this skill's folder>/findings.schema.json`. For a PR or third-party code, add the untrusted-data line to the brief.
 
 ## 3. Verify each finding
 

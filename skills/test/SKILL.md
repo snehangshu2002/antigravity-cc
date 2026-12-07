@@ -18,7 +18,7 @@ Detect the runner from the repo (e.g. `pubspec.yaml` → `flutter test` / `dart 
 - Fixing failing tests (`run`, or a test path): run the tests yourself first and put the failure output in `context.txt`.
 - Rule for agy: do not change production code to make tests pass unless the test exposes a real bug - and then say so explicitly. Never delete tests or weaken assertions.
 
-Run with `--mode accept-edits`, after `git status --short`.
+Run with the edit flags from step 4 of the protocol (`--mode accept-edits --disable-slash-commands`), after `git status --short`.
 
 ## 3. Run, feed back, repeat (max 3 rounds)
 

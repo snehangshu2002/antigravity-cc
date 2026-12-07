@@ -1,6 +1,6 @@
 {
   "name": "antigravity",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Delegate work from Claude Code to Google's Antigravity CLI (agy): review, debug, tasks and tests, with Claude verifying every result.",
   "author": {
     "name": "snehangshu2002",
@@ -9,5 +9,31 @@
   "homepage": "https://github.com/snehangshu2002/antigravity-cc",
   "repository": "https://github.com/snehangshu2002/antigravity-cc",
   "license": "MIT",
-  "keywords": ["antigravity", "agy", "gemini", "delegate", "subagent", "review", "debug"]
+  "keywords": ["antigravity", "agy", "gemini", "delegate", "subagent", "review", "debug"],
+  "userConfig": {
+    "default_model": {
+      "type": "string",
+      "title": "Default agy model",
+      "description": "Model passed to agy with --model, e.g. gemini-4-hydrogen-medium. Run `agy models` for the list. Empty = agy's own default.",
+      "default": ""
+    },
+    "effort": {
+      "type": "string",
+      "title": "Default reasoning effort",
+      "description": "Passed to agy with --effort: low, medium, high, xhigh or max. Empty = agy's default.",
+      "default": ""
+    },
+    "timeout": {
+      "type": "string",
+      "title": "agy run timeout",
+      "description": "Value for agy --print-timeout, e.g. 300s, 900s, 25m. Runs that hit it return a partial answer that can be resumed.",
+      "default": "900s"
+    },
+    "auto_delegate": {
+      "type": "string",
+      "title": "Let Claude delegate on its own",
+      "description": "on = Claude may hand large, well-defined jobs to Antigravity without being asked (following the plugin's cost rules). off = only when you run /antigravity:* or mention Antigravity/agy.",
+      "default": "on"
+    }
+  }
 }

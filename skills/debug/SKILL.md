@@ -28,7 +28,7 @@ Read the cited code. Confirm the cause explains every piece of evidence. If it d
 
 ## 4. Fix - only if asked
 
-- If `$ARGUMENTS` contains `--fix`: continue the same agy conversation (`--conversation <id>`) with `--mode accept-edits`, asking for the minimal fix (plus a regression test if the project has tests).
+- If `$ARGUMENTS` contains `--fix`: continue the same agy conversation (`--conversation <id>`) with the edit flags from step 4 of the protocol (`--mode accept-edits --disable-slash-commands`), asking for the minimal fix (plus a regression test if the project has tests).
 - Otherwise report the diagnosis and ask whether to apply the fix.
 
 After a fix: verify the diff per the protocol, re-run the reproduction from step 1, and run the related tests.
