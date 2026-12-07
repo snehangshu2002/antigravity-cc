@@ -25,7 +25,7 @@ try {
 
   const lines = [
     "antigravity plugin settings (Antigravity CLI / agy delegation):",
-    `- agy flags: ${model ? `--model ${model}` : "agy default model"}; ${effort ? `--effort ${effort}` : "agy default effort"}; --print-timeout ${timeout}`,
+    `- agy model: ${model ? `${model} if \`agy models\` lists it, otherwise auto-pick` : "auto-pick from `agy models`"} (see the antigravity subagent, step 1); ${effort ? `--effort ${effort}` : "agy default effort"}; --print-timeout ${timeout}`,
     `- plugin root: ${root} (trajectory audit: node "${join(root, "scripts", "agy-trace.mjs")}" <conversation_id>)`,
     "- When delegating to the antigravity subagent, include these settings and the plugin root in its prompt.",
     auto

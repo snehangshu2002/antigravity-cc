@@ -39,7 +39,7 @@ Set when enabling the plugin, or later in Claude Code's plugin settings:
 
 | Option | Default | Meaning |
 |---|---|---|
-| `default_model` | *(agy default)* | `--model` for agy runs, e.g. `gemini-4-hydrogen-medium` (`agy models` lists them) |
+| `default_model` | *(auto)* | Preferred `--model`, e.g. `gemini-4-hydrogen-medium`. Used only if `agy models` lists it; otherwise the plugin auto-picks the first `(High)` model your account has |
 | `effort` | *(agy default)* | `--effort`: `low`, `medium`, `high`, `xhigh`, `max` |
 | `timeout` | `900s` | `--print-timeout` for agy runs |
 | `auto_delegate` | `on` | `off` = use Antigravity only when you ask |

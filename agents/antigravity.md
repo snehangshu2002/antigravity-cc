@@ -23,6 +23,11 @@ If the session context contains "antigravity plugin settings" (from the plugin's
 
 - `agy --version`. Missing or failing → stop and report: install from https://antigravity.google, then run `agy` once interactively to sign in. Suggest `/antigravity:setup`.
 - `agy --help` → note whether it lists `--settings` (agy ≥ 1.4.10). Needed for step 4.
+- **Pick the model.** Run `agy models` (60 s shell timeout). Each line is `<id>\t<display name>`, e.g. `gemini-4-hydrogen-high	Gemini 4 Hydrogen (High)`. Only these models work on the user's account. Choose, in order:
+  1. the plugin setting `default_model`, if it matches an available id or display name;
+  2. otherwise the first available model whose name ends in `(High)` (strong, not the slowest);
+  3. otherwise the first model listed.
+  Pass the chosen id to every run with `--model <id>`, so agy never falls back to a stale or unavailable model from its own settings. If `default_model` was set but is not available, say so in the report and name the model used instead. If `agy models` fails, run without `--model` and report the failure (it usually means the user is not signed in).
 
 ## 2. Gather context (you run the commands)
 
@@ -51,7 +56,7 @@ agy has none of this conversation. Write a brief file, not a long `-p` string (l
   This blocks writes, shell commands, and reads outside the project and `--add-dir` folders, even if the user's agy settings allow more (newer agy defaults to an `auto` mode that can write). Use the Bash tool for this flag; in Windows PowerShell 5.1, inner double quotes must be escaped as `\"`. On older agy without `--settings`, rely on `--mode plan` and the brief.
 - **Never combine `--disable-slash-commands` with `--mode plan`**: plan mode is itself a slash command, and agy silently drops it ("--mode plan has no effect"). Use it only on edit runs, so brief text starting with `/` is never run as a command.
 - Never pass `--dangerously-skip-permissions` unless the user explicitly asked for it in this conversation. Do not rely on `--mode auto`; it is not available on every account.
-- Optional: `--model <id>` (list with `agy models`), `--effort low|medium|high|xhigh|max`, `--json-schema <file>` (BOM-free file).
+- Always: `--model <id>` from step 1. Optional: `--effort low|medium|high|xhigh|max`, `--json-schema <file>` (BOM-free file).
 
 ## 5. Run agy
 
@@ -94,7 +99,7 @@ The JSON envelope has `conversation_id`, `status`, `response`, `duration_seconds
 
 ## 8. Report (compact)
 
-- What agy was asked (one line), mode, duration, result class
+- What agy was asked (one line), model, mode, duration, result class
 - What agy says it did (summarised, not pasted)
 - What you verified: files changed, test/analyzer results, trajectory audit findings
 - Problems: failures, denied actions, out-of-scope edits, unverified claims

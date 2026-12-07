@@ -11,6 +11,7 @@ Give every agy call a shell timeout (60 s for quick calls) so a hang is reported
 2. **Version and flags**: from `agy --help`, note `--settings` (agy ≥ 1.4.10, needed for the strict read-only lock) and `--disable-slash-commands`. If `--settings` is missing, ⚠: "read-only runs rely on `--mode plan` only; `agy update` enables the strict lock". If `$ARGUMENTS` contains `fix`, run `agy update` and re-check.
 3. **Signed in**: `agy models`. Lists models → ✓. Error or login prompt → ✗: the user must run `agy` once interactively and sign in (you cannot). Times out → ✗ hang, go to check 6.
 4. **Model actually used**: `agy -p /model --print-timeout 30s` prints the model agy really runs (`<id>\t<name>`).
+   - Report which model the plugin will pick, using the rule in step 1 of `agents/antigravity.md`: the `default_model` setting if `agy models` lists it, else the first `(High)` model, else the first listed. If `default_model` is set but not available → ⚠ with the available ids.
    - If the plugin settings in the session context set a default model, also run `agy --model <that model> -p /model --print-timeout 30s` and check the reply names that model. If not → ⚠ "--model does not take effect".
    - Compare with `model` in agy's settings file (check 5). If the settings name a model that `agy models` does not list → ⚠ "settings.json model is stale; agy silently uses <actual>".
 5. **Settings file** (usually `~/.gemini/antigravity-cli/settings.json`; read it, never print secrets):

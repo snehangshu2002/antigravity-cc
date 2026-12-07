@@ -14,7 +14,7 @@
     "default_model": {
       "type": "string",
       "title": "Default agy model",
-      "description": "Model passed to agy with --model, e.g. gemini-4-hydrogen-medium. Run `agy models` for the list. Empty = agy's own default.",
+      "description": "Preferred agy model id, e.g. gemini-4-hydrogen-medium (run `agy models` for yours). Used only if your account lists it. Empty or unavailable = auto-pick: the first '(High)' model from `agy models`, else the first listed.",
       "default": ""
     },
     "effort": {

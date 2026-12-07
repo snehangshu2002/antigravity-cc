@@ -41,6 +41,8 @@ test("protocol keeps the rules learned from agy behaviour", () => {
   assert.match(agent, /Never combine `--disable-slash-commands` with `--mode plan`/);
   assert.match(agent, /print_timeout/);
   assert.match(agent, /allowNonWorkspaceAccess":false/);
+  assert.match(agent, /Pick the model\.\*\* Run `agy models`/);
+  assert.match(agent, /first available model whose name ends in `\(High\)`/);
 });
 
 function runHook(env) {
@@ -55,6 +57,7 @@ test("SessionStart hook: defaults", () => {
   const h = runHook({});
   assert.equal(h.hookEventName, "SessionStart");
   assert.match(h.additionalContext, /--print-timeout 900s/);
+  assert.match(h.additionalContext, /auto-pick from `agy models`/);
   assert.match(h.additionalContext, /Auto-delegation ON/);
   assert.match(h.additionalContext, /agy-trace\.mjs/);
 });
@@ -66,7 +69,7 @@ test("SessionStart hook: user options", () => {
     CLAUDE_PLUGIN_OPTION_TIMEOUT: "25m",
     CLAUDE_PLUGIN_OPTION_AUTO_DELEGATE: "off",
   });
-  assert.match(h.additionalContext, /--model gemini-4-hydrogen-low/);
+  assert.match(h.additionalContext, /gemini-4-hydrogen-low if `agy models` lists it, otherwise auto-pick/);
   assert.match(h.additionalContext, /--effort high/);
   assert.match(h.additionalContext, /--print-timeout 25m/);
   assert.match(h.additionalContext, /Auto-delegation OFF/);
