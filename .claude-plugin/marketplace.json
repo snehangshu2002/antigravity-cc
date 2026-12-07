@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "antigravity-cc",
+  "description": "Use Google's Antigravity CLI (agy) from inside Claude Code.",
+  "owner": {
+    "name": "snehangshu2002",
+    "url": "https://github.com/snehangshu2002"
+  },
+  "plugins": [
+    {
+      "name": "antigravity",
+      "description": "Delegate review, debugging, tasks and tests to the Antigravity CLI (agy); Claude verifies every result.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

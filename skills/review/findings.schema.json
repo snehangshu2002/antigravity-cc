@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "summary": { "type": "string" },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "file": { "type": "string" },
+          "line": { "type": "integer" },
+          "severity": { "type": "string", "enum": ["high", "medium", "low"] },
+          "category": { "type": "string", "enum": ["bug", "security", "performance", "project-rule", "maintainability"] },
+          "summary": { "type": "string" },
+          "failure_scenario": { "type": "string" },
+          "suggested_fix": { "type": "string" }
+        },
+        "required": ["file", "severity", "category", "summary", "failure_scenario"]
+      }
+    }
+  },
+  "required": ["summary", "findings"]
+}

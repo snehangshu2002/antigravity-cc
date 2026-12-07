@@ -1,0 +1,13 @@
+{
+  "name": "antigravity",
+  "version": "0.1.0",
+  "description": "Delegate work from Claude Code to Google's Antigravity CLI (agy): review, debug, tasks and tests, with Claude verifying every result.",
+  "author": {
+    "name": "snehangshu2002",
+    "url": "https://github.com/snehangshu2002"
+  },
+  "homepage": "https://github.com/snehangshu2002/antigravity-cc",
+  "repository": "https://github.com/snehangshu2002/antigravity-cc",
+  "license": "MIT",
+  "keywords": ["antigravity", "agy", "gemini", "delegate", "subagent", "review", "debug"]
+}
