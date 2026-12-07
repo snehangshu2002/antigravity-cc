@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="antigravity-cc: Claude Code delegates work to the Antigravity CLI and verifies the result">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#131a26"/></linearGradient>
+  <radialGradient id="gc" r=".5"><stop offset="0" stop-color="#d97757" stop-opacity=".55"/><stop offset="1" stop-color="#d97757" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ga" r=".5"><stop offset="0" stop-color="#4c8df6" stop-opacity=".55"/><stop offset="1" stop-color="#4c8df6" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+</defs>
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+  .flow{stroke-dasharray:6 10;animation:dash 1.2s linear infinite} .back{animation-direction:reverse}
+  @keyframes dash{to{stroke-dashoffset:-32}}
+  .halo{transform-box:fill-box;transform-origin:center;animation:breathe 3s ease-in-out infinite}
+  .halo2{animation-delay:1.5s}
+  @keyframes breathe{0%,100%{transform:scale(.85);opacity:.7}50%{transform:scale(1.08);opacity:1}}
+  .ok{animation:okp 6s ease-in-out infinite}
+  @keyframes okp{0%,55%{opacity:0;transform:translateY(6px)}65%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="1199" height="359" rx="18" fill="none" stroke="#30363d"/>
+
+<text x="600" y="70" text-anchor="middle" class="t" font-size="44" font-weight="700" letter-spacing="-1">antigravity<tspan fill="#d97757">-cc</tspan></text>
+<text x="600" y="104" text-anchor="middle" class="t" font-size="18" fill="#8b949e">Hand work from Claude Code to Google's Antigravity CLI — and verify every result</text>
+
+<!-- links -->
+<path d="M330 197 C 520 145, 680 145, 870 197" fill="none" stroke="#d97757" stroke-width="2.5" class="flow"/>
+<path d="M870 233 C 680 285, 520 285, 330 233" fill="none" stroke="#4c8df6" stroke-width="2.5" class="flow back"/>
+
+<!-- packets -->
+<g><rect x="-58" y="-15" width="116" height="30" rx="15" fill="#1c2330" stroke="#d97757"/><text text-anchor="middle" y="5" class="t m" font-size="13" fill="#d97757">brief.md</text>
+  <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.45;1" calcMode="linear" path="M330 197 C 520 145, 680 145, 870 197"/>
+  <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.05;.4;.46;1"/></g>
+<g><rect x="-66" y="-15" width="132" height="30" rx="15" fill="#1c2330" stroke="#4c8df6"/><text text-anchor="middle" y="5" class="t m" font-size="13" fill="#4c8df6">result.json</text>
+  <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.45;.85;1" calcMode="linear" path="M870 233 C 680 285, 520 285, 330 233"/>
+  <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.45;.5;.8;.86;1"/></g>
+
+<!-- nodes -->
+<circle cx="260" cy="215" r="110" fill="url(#gc)" class="halo"/>
+<circle cx="260" cy="215" r="66" fill="#161b22" stroke="#d97757" stroke-width="2"/>
+<text x="260" y="211" text-anchor="middle" class="t" font-size="19" font-weight="700">Claude Code</text>
+<text x="260" y="235" text-anchor="middle" class="t" font-size="13" fill="#8b949e">plans · verifies</text>
+
+<circle cx="940" cy="215" r="110" fill="url(#ga)" class="halo halo2"/>
+<circle cx="940" cy="215" r="66" fill="#161b22" stroke="#4c8df6" stroke-width="2"/>
+<text x="940" y="211" text-anchor="middle" class="t" font-size="19" font-weight="700">Antigravity</text>
+<text x="940" y="235" text-anchor="middle" class="t m" font-size="13" fill="#8b949e">agy · Gemini</text>
+
+<!-- verified chip -->
+<g class="ok"><rect x="198" y="297" width="124" height="30" rx="15" fill="#12261a" stroke="#3fb950"/>
+<text x="260" y="317" text-anchor="middle" class="t" font-size="14" font-weight="600" fill="#3fb950">✓ verified</text></g>
+
+<text x="600" y="334" text-anchor="middle" class="t m" font-size="13" fill="#6e7681">/antigravity:review · debug · task · test · setup · status</text>
+</svg>

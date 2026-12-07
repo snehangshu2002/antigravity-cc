@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="How a command flows: you, Claude Code and Antigravity">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .wire{stroke-dasharray:4 7;animation:dash 1s linear infinite} @keyframes dash{to{stroke-dashoffset:-22}} @keyframes g0{0%,0%{stroke-opacity:.25}1.875%,92.5%{stroke-opacity:1}94.375%,100%{stroke-opacity:.25}}@keyframes f0{0%,0%{fill-opacity:0}1.875%,92.5%{fill-opacity:.14}94.375%,100%{fill-opacity:0}}@keyframes g1{0%,12.787%{stroke-opacity:.25}14.662%,92.5%{stroke-opacity:1}94.375%,100%{stroke-opacity:.25}}@keyframes f1{0%,12.787%{fill-opacity:0}14.662%,92.5%{fill-opacity:.14}94.375%,100%{fill-opacity:0}}@keyframes g2{0%,24.189%{stroke-opacity:.25}26.064%,92.5%{stroke-opacity:1}94.375%,100%{stroke-opacity:.25}}@keyframes f2{0%,24.189%{fill-opacity:0}26.064%,92.5%{fill-opacity:.14}94.375%,100%{fill-opacity:0}}@keyframes g3{0%,35.591%{stroke-opacity:.25}37.466%,92.5%{stroke-opacity:1}94.375%,100%{stroke-opacity:.25}}@keyframes f3{0%,35.591%{fill-opacity:0}37.466%,92.5%{fill-opacity:.14}94.375%,100%{fill-opacity:0}}@keyframes g4{0%,49.1%{stroke-opacity:.25}50.975%,92.5%{stroke-opacity:1}94.375%,100%{stroke-opacity:.25}}@keyframes f4{0%,49.1%{fill-opacity:0}50.975%,92.5%{fill-opacity:.14}94.375%,100%{fill-opacity:0}}@keyframes g5{0%,62.609%{stroke-opacity:.25}64.484%,92.5%{stroke-opacity:1}94.375%,100%{stroke-opacity:.25}}@keyframes f5{0%,62.609%{fill-opacity:0}64.484%,92.5%{fill-opacity:.14}94.375%,100%{fill-opacity:0}}@keyframes g6{0%,74.011%{stroke-opacity:.25}75.886%,92.5%{stroke-opacity:1}94.375%,100%{stroke-opacity:.25}}@keyframes f6{0%,74.011%{fill-opacity:0}75.886%,92.5%{fill-opacity:.14}94.375%,100%{fill-opacity:0}}@keyframes g7{0%,85%{stroke-opacity:.25}86.875%,92.5%{stroke-opacity:1}94.375%,100%{stroke-opacity:.25}}@keyframes f7{0%,85%{fill-opacity:0}86.875%,92.5%{fill-opacity:.14}94.375%,100%{fill-opacity:0}} @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="470" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="40" font-size="18" font-weight="700" fill="#e6edf3">How a command flows</text>
+<text x="1172" y="40" text-anchor="end" font-size="13" fill="#8b949e">Claude runs commands and checks · agy does the heavy reading and editing</text>
+<rect x="20" y="70" width="1160" height="102" rx="12" fill="#3fb950" fill-opacity=".05" stroke="#3fb950" stroke-opacity=".22"/>
+<text x="40" y="123" font-size="15" font-weight="700" fill="#3fb950">You</text>
+<text x="40" y="142" font-size="11.5" fill="#8b949e"></text>
+<rect x="20" y="200" width="1160" height="102" rx="12" fill="#d97757" fill-opacity=".05" stroke="#d97757" stroke-opacity=".22"/>
+<text x="40" y="253" font-size="15" font-weight="700" fill="#d97757">Claude Code</text>
+<text x="40" y="272" font-size="11.5" fill="#8b949e">runs every command</text>
+<rect x="20" y="330" width="1160" height="102" rx="12" fill="#4c8df6" fill-opacity=".05" stroke="#4c8df6" stroke-opacity=".22"/>
+<text x="40" y="383" font-size="15" font-weight="700" fill="#4c8df6">Antigravity (agy)</text>
+<text x="40" y="402" font-size="11.5" fill="#8b949e">Gemini reads &amp; edits</text>
+<line x1="190" y1="76" x2="190" y2="426" stroke="#30363d"/>
+<path d="M290 125 L405 255 L545 255 L685 255 L825 385 L965 255 L1105 255 L1105 125" fill="none" stroke="#8b949e" stroke-opacity=".55" stroke-width="1.6" class="wire"/>
+<g>
+  <rect x="204" y="96" width="172" height="58" rx="12" fill="#161b22" stroke="#3fb950" stroke-width="1.6" style="animation:g0 16s linear infinite"/>
+  <rect x="204" y="96" width="172" height="58" rx="12" fill="#3fb950" style="animation:f0 16s linear infinite"/>
+  <text x="290" y="122" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e6edf3">/antigravity:review</text>
+  <text x="290" y="140" text-anchor="middle" font-size="11" fill="#8b949e">or Claude decides</text>
+</g>
+<g>
+  <rect x="341" y="226" width="128" height="58" rx="12" fill="#161b22" stroke="#d97757" stroke-width="1.6" style="animation:g1 16s linear infinite"/>
+  <rect x="341" y="226" width="128" height="58" rx="12" fill="#d97757" style="animation:f1 16s linear infinite"/>
+  <text x="405" y="252" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e6edf3">① Preflight</text>
+  <text x="405" y="270" text-anchor="middle" font-size="11" fill="#8b949e">version · pick model</text>
+</g>
+<g>
+  <rect x="481" y="226" width="128" height="58" rx="12" fill="#161b22" stroke="#d97757" stroke-width="1.6" style="animation:g2 16s linear infinite"/>
+  <rect x="481" y="226" width="128" height="58" rx="12" fill="#d97757" style="animation:f2 16s linear infinite"/>
+  <text x="545" y="252" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e6edf3">② Context</text>
+  <text x="545" y="270" text-anchor="middle" font-size="11" fill="#8b949e">git diff, test output</text>
+</g>
+<g>
+  <rect x="621" y="226" width="128" height="58" rx="12" fill="#161b22" stroke="#d97757" stroke-width="1.6" style="animation:g3 16s linear infinite"/>
+  <rect x="621" y="226" width="128" height="58" rx="12" fill="#d97757" style="animation:f3 16s linear infinite"/>
+  <text x="685" y="252" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e6edf3">③ Brief</text>
+  <text x="685" y="270" text-anchor="middle" font-size="11" fill="#8b949e">brief.md, no shell</text>
+</g>
+<g>
+  <rect x="761" y="356" width="128" height="58" rx="12" fill="#161b22" stroke="#4c8df6" stroke-width="1.6" style="animation:g4 16s linear infinite"/>
+  <rect x="761" y="356" width="128" height="58" rx="12" fill="#4c8df6" style="animation:f4 16s linear infinite"/>
+  <text x="825" y="382" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e6edf3">④ agy runs</text>
+  <text x="825" y="400" text-anchor="middle" font-size="11" fill="#8b949e">plan / accept-edits</text>
+</g>
+<g>
+  <rect x="901" y="226" width="128" height="58" rx="12" fill="#161b22" stroke="#d97757" stroke-width="1.6" style="animation:g5 16s linear infinite"/>
+  <rect x="901" y="226" width="128" height="58" rx="12" fill="#d97757" style="animation:f5 16s linear infinite"/>
+  <text x="965" y="252" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e6edf3">⑤ Classify</text>
+  <text x="965" y="270" text-anchor="middle" font-size="11" fill="#8b949e">OK · timeout · quota</text>
+</g>
+<g>
+  <rect x="1041" y="226" width="128" height="58" rx="12" fill="#161b22" stroke="#d97757" stroke-width="1.6" style="animation:g6 16s linear infinite"/>
+  <rect x="1041" y="226" width="128" height="58" rx="12" fill="#d97757" style="animation:f6 16s linear infinite"/>
+  <text x="1105" y="252" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e6edf3">⑥ Verify</text>
+  <text x="1105" y="270" text-anchor="middle" font-size="11" fill="#8b949e">diff · tests · trace</text>
+</g>
+<g>
+  <rect x="1041" y="96" width="128" height="58" rx="12" fill="#161b22" stroke="#3fb950" stroke-width="1.6" style="animation:g7 16s linear infinite"/>
+  <rect x="1041" y="96" width="128" height="58" rx="12" fill="#3fb950" style="animation:f7 16s linear infinite"/>
+  <text x="1105" y="122" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e6edf3">Verified report</text>
+  <text x="1105" y="140" text-anchor="middle" font-size="11" fill="#8b949e">nothing committed</text>
+</g>
+<g><circle r="13" fill="#e6edf3" fill-opacity=".12"/><circle r="6.5" fill="#e6edf3"/>
+  <animateMotion dur="16s" repeatCount="indefinite" calcMode="linear" keyPoints="0.0000;0.0000;0.1570;0.1570;0.2836;0.2836;0.4102;0.4102;0.5830;0.5830;0.7558;0.7558;0.8824;0.8824;1.0000;1.0000;1.0000" keyTimes="0.0000;0.0563;0.1279;0.1841;0.2419;0.2981;0.3559;0.4122;0.4910;0.5472;0.6261;0.6823;0.7401;0.7964;0.8500;0.9063;1.0000" path="M290 125 L405 255 L545 255 L685 255 L825 385 L965 255 L1105 255 L1105 125"/></g>
+</svg>
